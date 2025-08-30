@@ -12,7 +12,7 @@ android {
         applicationId = "com.pix2ray.ang"
         minSdk = 21
         targetSdk = 35
-        versionCode = 610
+        versionCode = 620
         versionName = "pix-1.9.14"
         multiDexEnabled = true
         splits {

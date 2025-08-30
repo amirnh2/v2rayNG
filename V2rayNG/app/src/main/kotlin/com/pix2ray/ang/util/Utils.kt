@@ -27,6 +27,7 @@ import com.pix2ray.ang.dto.Language
 import com.pix2ray.ang.extension.toast
 import com.pix2ray.ang.handler.MmkvManager
 import com.pix2ray.ang.service.V2RayServiceManager
+import java.io.ByteArrayOutputStream
 import java.io.IOException
 import java.net.*
 import java.util.*
@@ -476,6 +477,7 @@ object Utils {
         try {
             if (value.isNullOrEmpty()) return false
             if (URLUtil.isHttpsUrl(value)) return true
+            if (URLUtil.isHttpUrl(value)) return true
             if (URLUtil.isHttpUrl(value) && value.contains(LOOPBACK)) return true
         } catch (e: Exception) {
             e.printStackTrace()
